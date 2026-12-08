@@ -22,10 +22,10 @@ I enjoy developing software applications, designing backend systems, working wit
 - Flutter, Spring Boot, Supabase, Google Cloud Vision API, Gemini API.
 - Features include AI receipt recognition, expense categorisation, budget planning and shared financial management.
 
-**2. Heritage Bloom**
-- Heritage tourism mobile application.
-- Flutter and Supabase.
-- Includes GPS-verified heritage visits, digital passport stamps and scrapbook features.
+**2. Apparel4U**
+- Web-based online apparel shopping platform.
+- Developed using PHP, MySQL, HTML, CSS and JavaScript.
+- Includes product management, shopping cart, voucher management, Stripe payment integration and admin management.
 
 **3. Fingerprint Enhancement System**
 - Image processing system for enhancing noise-degraded fingerprint images.
