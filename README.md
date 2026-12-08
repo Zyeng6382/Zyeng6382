@@ -24,7 +24,7 @@ I enjoy developing software applications, designing backend systems, working wit
 
 **2. Apparel4U**
 - Web-based online apparel shopping platform.
-- Developed using PHP, MySQL, HTML, CSS and JavaScript.
+- Developed using MySQL, HTML, CSS, JavaScript and Python.
 - Includes product management, shopping cart, voucher management, Stripe payment integration and admin management.
 
 **3. Fingerprint Enhancement System**
