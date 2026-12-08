@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Sew Zhi Yeng 👋
 
-<!--
-**Zyeng6382/Zyeng6382** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Year 3 Software Engineering student at Tunku Abdul Rahman University of Management and Technology (TAR UMT), Malaysia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy developing software applications, designing backend systems, working with databases, and exploring AI-powered solutions.
+
+### 💻 Technical Skills
+
+- **Programming:** Java, Python, Dart, SQL
+- **Frontend:** Flutter
+- **Backend:** Spring Boot
+- **Database:** Supabase, PostgreSQL
+- **Tools:** Git, GitHub, Android Studio, VS Code
+- **Interests:** AI Integration, Software Development, Database Design
+
+### 🚀 Featured Projects
+
+**1. FinSight Management System**
+- AI-powered personal finance management application.
+- Flutter, Spring Boot, Supabase, Google Cloud Vision API, Gemini API.
+- Features include AI receipt recognition, expense categorisation, budget planning and shared financial management.
+
+**2. Heritage Bloom**
+- Heritage tourism mobile application.
+- Flutter and Supabase.
+- Includes GPS-verified heritage visits, digital passport stamps and scrapbook features.
+
+**3. Fingerprint Enhancement System**
+- Image processing system for enhancing noise-degraded fingerprint images.
+- Python and digital image processing techniques.
+
+### 📫 Connect With Me
+- LinkedIn: linkedin.com/in/zhi-yeng-sew-687896427/
+- Email: sewzhiyeng@gmail.com
